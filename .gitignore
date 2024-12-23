@@ -3,3 +3,5 @@
 *.swp
 makecards
 makecourt
+config.bat
+node_modules
